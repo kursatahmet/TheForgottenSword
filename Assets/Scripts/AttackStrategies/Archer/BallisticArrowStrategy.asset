@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e24e712baa4276e419b22044d7668233, type: 3}
+  m_Name: BallisticArrowStrategy
+  m_EditorClassIdentifier: Assembly-CSharp::BallisticArrowStrategy
+  damage: 10
+  knockbackForce: 0.5
+  knockbackDuration: 0.15
+  arrowPrefab: {fileID: 7100174331735474667, guid: 3f7518a6ca05a1e43877744e00d037fc, type: 3}
+  spawnOffset: {x: 0, y: 0.5}
+  flightDuration: 1.2

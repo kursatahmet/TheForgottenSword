@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15dd3807a58ff1428c710a92f254afa, type: 3}
+  m_Name: QuestSO
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questId: 1
+  questName: Oldur
+  description: Dusman Oldu
+  requiredActions:
+  - {fileID: 11400000, guid: ad410a5ece3e3bd4a821be740ffcc62d, type: 2}
+  - {fileID: 11400000, guid: e7836ddd7433cc44084703756a463e96, type: 2}
+  rewards:
+  - {fileID: 11400000, guid: 1fb66d7b8d654084cad0f53839c925a1, type: 2}
+  onQuestStarted: {fileID: 11400000, guid: 0053f7e001ca3d64b9fe90e456156830, type: 2}
+  onQuestCompleted: {fileID: 11400000, guid: 4906948e4c0520d48801bb73a96625d6, type: 2}
+  isCompleted: 0

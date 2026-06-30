@@ -1,0 +1,28 @@
+key,en,tr
+ui.play,Play,Oyna
+ui.settings,Settings,Ayarlar
+ui.credits,Credits,Künye
+ui.quit,Quit,Çıkış
+ui.resume,Resume,Devam Et
+ui.restart,Restart,Yeniden Başla
+ui.return_menu,Return Menu,Ana Menü
+ui.game_over,Game Over,Oyun Bitti
+ui.apply,Apply,Uygula
+ui.back,Back,Geri
+ui.display_mode,Display Mode:,Ekran Modu:
+ui.resolution,Resolution:,Çözünürlük:
+ui.sound,Sound:,Ses:
+ui.full_screen,Full Screen,Tam Ekran
+ui.windowed,Windowed,Pencereli
+ui.borderless,Borderless,Kenarlıksız
+ui.language,Language:,Dil:
+stat.health,Health,Sağlık
+stat.stamina,Stamina,Stamina
+stat.attackpower,AttackPower,Saldırı Gücü
+stat.attack_power,Attack Power,Saldırı Gücü
+stat.max,MAX,MAX
+stat.tier,Tier: {0},Kademe: {0}
+stat.upgrade,Upgrade ({0} XP),Yükselt ({0} XP)
+combat.parry,PARRY!,SAVUŞTURMA!
+combat.counter,COUNTER ATTACK!,KARŞI SALDIRI!
+combat.dodge,DODGE!,KAÇIŞ!

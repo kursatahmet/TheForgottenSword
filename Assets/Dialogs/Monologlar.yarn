@@ -1,0 +1,163 @@
+title: baslangic1
+position: 0,200
+---
+Ansızın evimizin kapısı çaldı. Başkumandan emir vermiş\: Seferberlik ilanı! #line:mon01
+<<jump baslangic2>>
+===
+
+title: baslangic2
+position: -8,361
+---
+Bunu duyan diğer ebeveynler hepsi birden ağlamaya başladılar. Ailenin erkekleri olarak zorunlu bir şekilde askere gitmek zorunda kaldım. #line:mon02
+<<jump baslangic3>>
+===
+
+title: baslangic3
+position: -7,586
+---
+Kışlaya geldiğimizde bir zırh, kalkan ve kılıç verdiler. Bunlarla talime başlayacakmışım. #line:mon03
+===
+
+title: savas1
+position: 288,201
+---
+Büyük bir ovada iki ordu karşı karşıya geldi. Kimisi yaya kimisi atlı... #line:mon04
+<<jump savas2>>
+===
+
+title: savas2
+position: 284,410
+---
+Bana at verilmediği için yaya olarak savaşa katıldım ancak bunun çok korkunç etkilerinin olacağını bilmiyordum. #line:mon05
+<<jump savas3>>
+===
+
+title: savas3
+position: 292,582
+---
+Hücum borusu çaldığı gibi iki ordu birbirimize girdik. Ova artık yeşil değil, kıpkırmızıydı. #line:mon06
+<<jump savas4>>
+===
+
+title: savas4
+position: 298,729
+---
+Savaş sırasında kafama sert bir cisim çarpıp bayıldığımı hatırlıyorum. Garip bir köye benziyor. En iyisi kendimi savunmam gerek. #line:mon07
+===
+
+title: koy1
+position: 535,196
+---
+Köydekileri bir şekilde atlatabildik. Bu köprünün nereye gittiğini bilmiyorum ancak başka seçeneğim yok. #line:mon08
+<<jump koy2>>
+===
+
+title: koy2
+position: 539,353
+---
+Askerlerden duyduğuma göre başkumandan bu mağaranın en derininde olduğunu öğrendim. Ne kadar doğrudur bilemem tabiki. #line:mon09
+<<jump koy3>>
+===
+
+title: koy3
+position: 533,529
+---
+Eğer başkumandan yenilirse buradaki bütün ordu geri çekilebilir belki... #line:mon10
+===
+
+title: magara1
+position: 836,193
+---
+Askerlerin birinden bir harita buldum. Bu haritada başkumandanın bulunduğu oda da var. #line:mon11
+<<jump magara2>>
+===
+
+title: magara2
+position: 841,342
+---
+Bütün başkumandanların aynı dediğini o da demiş: İyi bir gelecek için... #line:mon12
+<<jump magara3>>
+===
+
+title: magara3
+position: 835,496
+---
+Biz bu dünyadan göçtüğümüzde artık bir geleceğimiz olur mu ki? Sanırım hepsini bulup indirmek lazım. #line:mon13
+===
+
+title: ilerleyis1
+position: 1144,195
+---
+Odanın içinde derisi olmayan kemikten oluşan biri var. Üniformasından anladığım kadarıyla kendisi başkumandan. #line:mon14
+<<jump ilerleyis2>>
+===
+
+title: ilerleyis2
+position: 1150,356
+---
+Karanlıkta fazlasıyla yorgun gözüküyor. Bunca aldığı karardan sonra vicdan azabı mı çekiyor? #line:mon15
+<<jump ilerleyis3>>
+===
+
+title: ilerleyis3
+position: 1151,526
+---
+Beni fark etti, yapabileceğim bir şey kalmadı. #line:mon16
+===
+
+title: secim1
+position: 1510,156
+---
+Yendim... Başkumandanı güçten kestim ancak... bu gerçekten doğru olan mı? #line:mon17
+<<jump secim2>>
+===
+
+title: secim2
+position: 1510,320
+---
+Onu burada yok edersem onun gibilerini de yok edebilirim. #line:mon18
+<<jump secim3>>
+===
+
+title: secim3
+position: 1502,489
+---
+Ya da bunların hepsini boş verip köyüme dönmeye de çalışabilirim. #line:mon19
+
+-> Canını bağışla #line:mon20
+    <<jump merhamet1>>
+-> Öldür #line:mon21
+    <<jump ileri1>>
+===
+
+title: merhamet1
+position: 1389,714
+---
+Bağışlamayı seçtim. Bunun bir döngü olduğunu unutmamak lazım. #line:mon22
+<<jump merhamet2>>
+===
+
+title: merhamet2
+position: 1388,851
+---
+İyi günler gelip geçer. Aynı şekilde kötü günler içinde öyle. #line:mon23
+<<jump merhamet3>>
+===
+
+title: merhamet3
+position: 1385,999
+---
+Onlar gibi millete üstten bakarak yaşayacağıma küçük ve huzurlu hayatımı yaşarım daha iyi. #line:mon24
+===
+
+title: ileri1
+position: 1684,737
+---
+Bu işler bu insalara bırakılamaz. Hepsinin elden geçirilmesi lazım. #line:mon25
+<<jump ileri2>>
+===
+title: ileri2
+position: 1696,901
+---
+Herkesi tek bir güç altında toplayıp huzuru sağlamalıyım yoksa aynı sorunlar başkalarınada gelecek. #line:mon26
+===

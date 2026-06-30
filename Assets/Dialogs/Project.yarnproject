@@ -1,0 +1,25 @@
+{
+  "projectFileVersion": 3,
+  "sourceFiles": [
+    "**/*.yarn"
+  ],
+  "excludeFiles": [
+    "**/*~/*",
+    "./Samples/Yarn Spinner*/*"
+  ],
+  "localisation": {
+    "en": {
+      "strings": "en.csv"
+    }
+  },
+  "baseLanguage": "tr",
+  "definitions": [
+    "Assembly-CSharp.ysls.json"
+  ],
+  "compilerOptions": {
+    "diagnosticsSeverity": {},
+    "yarnScriptEditor": {
+      "startNode": "Kademe1_Hareket"
+    }
+  }
+}

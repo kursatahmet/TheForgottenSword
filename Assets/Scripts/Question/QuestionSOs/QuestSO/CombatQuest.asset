@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15dd3807a58ff1428c710a92f254afa, type: 3}
+  m_Name: CombatQuest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questId: CombatQuest
+  questName: Combats
+  description: 
+  requiredActions:
+  - {fileID: 11400000, guid: f3fb50bec814acf47966d41945253da4, type: 2}
+  - {fileID: 11400000, guid: 7e6ea91d3578abf4793f5129947dd5e3, type: 2}
+  rewards: []
+  onQuestStarted: {fileID: 11400000, guid: e614979ad789c3a4fb2d7fde9ec0855d, type: 2}
+  onQuestCompleted: {fileID: 11400000, guid: 4017901e6653d9e4f9cc6f3d81b532fe, type: 2}
+  isCompleted: 0

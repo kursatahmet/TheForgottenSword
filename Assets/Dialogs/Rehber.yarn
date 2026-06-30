@@ -1,0 +1,60 @@
+title: Kademe1_Hareket
+position: 0,0
+---
+Eğitmen: Merhaba, genç savaşçı. Ben senin rehberin olacağım. #line:reh01
+Eğitmen: Önce temel hareketleri öğrenelim. #line:reh02
+Eğitmen: Sağa ve sola hareket etmek için A/D ya da yön tuşlarını kullanabilirsin. #line:reh03
+Eğitmen: Zıplamak için Space tuşuna bas. #line:reh04
+Eğitmen: Son olarak Dodge — Sol Shift tuşuna basarak hızlıca yana atla. #line:reh05
+Eğitmen: Dodge sırasında hasar almayacaksın. Bu savaşta hayat kurtarır. #line:reh06
+Eğitmen: Şimdi ilerle ve ilerideki bayrağa ulaş. Seni orada bekleyeceğim. #line:reh07
+===
+
+title: Kademe2a_Saldiri
+position: 400,0
+---
+Eğitmen: Güzel iş. Temel hareketi anladın. #line:reh08
+Eğitmen: Şimdi asıl meseleye gelelim — savaşmak. #line:reh09
+Eğitmen: Sol fare tuşu hafif saldırı, sağ fare tuşu ağır saldırıdır. #line:reh10
+Eğitmen: Orta fare tuşuna basarsan Alan Saldırısı yaparsın. Etraftaki tüm düşmanları aynı anda etkiler. #line:reh11
+Eğitmen: Karşındaki kuklaya üç saldırı tipini de dene. Haydi! #line:reh12
+===
+
+title: Kademe2b_Parry
+position: 700,0
+---
+Eğitmen: Aferin. Saldırıları kavradın. #line:reh13
+Eğitmen: Ama bir savaşçının gücü yalnızca saldırmaktan gelmez. #line:reh14
+Eğitmen: Düşman sana saldırırken tam o anda hafif saldırı yaparsan Parry yaparsın. #line:reh15
+Eğitmen: Düşman sersemler ve savunmasız kalır. #line:reh16
+Eğitmen: Sersemleyen düşmana hemen ağır saldırı yaparsan Counter-Attack devreye girer. #line:reh17
+Eğitmen: Counter-Attack çok daha fazla hasar verir. Hatta savaşı tek hamlede bitirebilir. #line:reh18
+Eğitmen: Haydi, dene! Kuklaya Parry ve Counter-Attack uygula. #line:reh19
+===
+
+title: Kademe3_XP
+position: 800,0
+---
+Eğitmen: Mükemmel. Gerçek bir savaşçı gibi davrandın. #line:reh20
+Eğitmen: Düşman yenildiğinde deneyim puanı — XP — kazanırsın. #line:reh21
+Eğitmen: Az önce ekranın üstünde XP'nin arttığını gördün mü? #line:reh22
+Eğitmen: Yeterince XP biriktirince seviye atlarsın ve özelliklerini geliştirebilirsin. #line:reh23
+Eğitmen: Tab tuşuna basarak stat panelini aç. #line:reh24
+Eğitmen: Sağlık mı, Stamina mı, yoksa Saldırı Gücü mü — seçim sana kalmış. #line:reh25
+===
+
+title: Kademe4_Bitis
+position: 1200,0
+---
+Eğitmen: İyi. Öğrendiklerini aklında tut. #line:reh26
+Eğitmen: Son bir ders daha — hayatta kalmak. #line:reh27
+Eğitmen: Savaş meydanında yara almak kaçınılmazdır. İşte o an can iksiri hayatını kurtarır. #line:reh28
+<<damagePlayer HealTutorial>>
+Eğitmen: Bak — sana bir darbe geldi, canın azaldı! #line:reh29
+Eğitmen: Panik yapma. R tuşuna basarak bir can iksiri iç ve canını yenile. #line:reh30
+<<waitForHeal HealTutorial>>
+Eğitmen: İşte böyle! İksirlerin sınırlıdır, bu yüzden onları akıllıca kullan. #line:reh31
+Eğitmen: Önündeki yol bundan çok daha zorlu olacak. #line:reh32
+Eğitmen: Her yapılan seçimin sonuçları olur. Bunu unutma. #line:reh33
+<<startMonolog MonologTrigger_TutorialToLevel1>>
+===

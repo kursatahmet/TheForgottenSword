@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15dd3807a58ff1428c710a92f254afa, type: 3}
+  m_Name: BasicAttacksQuest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questId: BasicAttack
+  questName: Basic Attacks
+  description: 
+  requiredActions:
+  - {fileID: 11400000, guid: c2751d0d1094ae846bd0af19aa0139c9, type: 2}
+  - {fileID: 11400000, guid: 7e07e0389efe8e2449410fd84f58d2e5, type: 2}
+  - {fileID: 11400000, guid: 24b7bbab83504084196f358b19ec363b, type: 2}
+  rewards:
+  - {fileID: 0}
+  onQuestStarted: {fileID: 11400000, guid: 184da509576a4a34aa2252c2779a3af5, type: 2}
+  onQuestCompleted: {fileID: 11400000, guid: e84a7466e1c0bda4aaf84eda0eda4198, type: 2}
+  isCompleted: 0
